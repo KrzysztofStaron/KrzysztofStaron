@@ -1,3 +1,4 @@
+# Krzysztof Staroń (Krzysztof Staron)
 
 I build things until they work, then I build harder things.
 
@@ -12,4 +13,4 @@ Now I train LLMs, write Rust, and ship AI products.
 
 TypeScript · Python · Rust · Kubernetes · LoRA fine-tuning
 
-**krzysztof@staron.dev · @KrzysztofStaron**
+**[staron.dev](https://staron.dev)** · krzysztof@staron.dev · @KrzysztofStaron
